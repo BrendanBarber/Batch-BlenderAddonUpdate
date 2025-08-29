@@ -1,0 +1,15 @@
+# Blender Addon Update Config
+
+# Path settings (Yes, I have Blender on Steam)
+blender_executable: "C:\Program Files (x86)\Steam\steamapps\common\Blender\blender.exe"
+blend_file: ""
+addon_folder: ""
+output_zip: ""
+
+# Addon settings (Name in __init__.py)
+addon_name: ""
+
+# Optional setings
+temp_folder: "C:\Temp\BlenderAddonTemp"
+backup_enabled: true
+verbose: true
